@@ -46,7 +46,13 @@ S3 (11) → S1 (01) hoặc S3 (10)
 
 ## 2. Sơ đồ Khối Tổng quan
 
-### 2.1 Kiến trúc Tổng thể
+### 2.1 Sơ đồ Khối Thực tế
+
+![Sơ đồ khối Viterbi Decoder](./sơ%20đồ%20khối.jfif)
+
+*Hình 1: Sơ đồ khối tổng quan của Viterbi Decoder - Xem file "sơ đồ khối.jfif" để xem chi tiết*
+
+### 2.2 Kiến trúc Tổng thể (Text Diagram)
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -68,7 +74,7 @@ S3 (11) → S1 (01) hoặc S3 (10)
 └─────────────────────────────────────────────────────────────┘
 ```
 
-### 2.2 Viterbi Core - Chi tiết
+### 2.3 Viterbi Core - Chi tiết
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
