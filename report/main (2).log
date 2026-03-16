@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999995 (MiKTeX 24.1) (preloaded format=xelatex 2026.1.9)  23 JAN 2026 23:52
+This is XeTeX, Version 3.141592653-2.6-0.999995 (MiKTeX 24.1) (preloaded format=xelatex 2026.1.9)  24 JAN 2026 04:53
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -564,26 +564,34 @@ Package caption Info: longtable package is loaded.
 ty
 Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
 ))
+(C:\Users\truong pc\AppData\Local\Programs\MiKTeX\tex/latex/caption\subcaption.
+sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count313
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count314
+)
 (C:\Users\truong pc\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.s
 ty
-\lst@mode=\count313
+\lst@mode=\count315
 \lst@gtempboxa=\box65
 \lst@token=\toks30
-\lst@length=\count314
+\lst@length=\count316
 \lst@currlwidth=\dimen189
-\lst@column=\count315
-\lst@pos=\count316
+\lst@column=\count317
+\lst@pos=\count318
 \lst@lostspace=\dimen190
 \lst@width=\dimen191
-\lst@newlines=\count317
-\lst@lineno=\count318
+\lst@newlines=\count319
+\lst@lineno=\count320
 \lst@maxwidth=\dimen192
 
 (C:\Users\truong pc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.st
 y
 File: lstmisc.sty 2023/02/27 1.9 (Carsten Heinz)
-\c@lstnumber=\count319
-\lst@skipnumbers=\count320
+\c@lstnumber=\count321
+\lst@skipnumbers=\count322
 \lst@framebox=\box66
 )
 (C:\Users\truong pc\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.c
@@ -612,99 +620,99 @@ Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 \f@nch@widthR=\skip75
 \@temptokenb=\toks31
 )
-Package hyperref Info: Option `colorlinks' set `true' on input line 53.
+Package hyperref Info: Option `colorlinks' set `true' on input line 54.
  (main (2).aux)
 \openout1 = `"main (2).aux"'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 57.
-LaTeX Font Info:    ... okay on input line 57.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 57.
-LaTeX Font Info:    ... okay on input line 57.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 57.
-LaTeX Font Info:    ... okay on input line 57.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 57.
-LaTeX Font Info:    ... okay on input line 57.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 57.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 58.
 LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 5
-7.
+8.
 
 (C:\Users\truong pc\AppData\Local\Programs\MiKTeX\tex/latex/base\ts1cmr.fd
 File: ts1cmr.fd 2023/04/13 v2.5m Standard LaTeX font definitions
 )
-LaTeX Font Info:    ... okay on input line 57.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 57.
-LaTeX Font Info:    ... okay on input line 57.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 57.
-LaTeX Font Info:    ... okay on input line 57.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 57.
-LaTeX Font Info:    ... okay on input line 57.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 57.
-LaTeX Font Info:    ... okay on input line 57.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 57.
-LaTeX Font Info:    ... okay on input line 57.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 58.
+LaTeX Font Info:    ... okay on input line 58.
 
 Package fontspec Info: Adjusting the maths setup (use [no-math] to avoid
 (fontspec)             this).
 
 \symlegacymaths=\mathgroup6
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 57.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 57.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 57.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 57.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 57.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 57.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 57.
-LaTeX Font Info:    Redeclaring math accent \check on input line 57.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 57.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 57.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 57.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 57.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 57.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 57.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 57.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 57.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 57.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 57.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 57.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 57.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 57.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 57.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 57.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 57.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 58.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 58.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 58.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 58.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 58.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 58.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 58.
+LaTeX Font Info:    Redeclaring math accent \check on input line 58.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 58.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 58.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 58.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 58.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 58.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 58.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 58.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 58.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 58.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 58.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 58.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 58.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 58.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 58.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 58.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 58.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 57.
+(Font)              `operators' in the math version `normal' on input line 58.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
 (Font)                  OT1/cmr/m/n --> TU/TimesNewRoman(0)/m/n on input line 5
-7.
+8.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 57.
+(Font)              `operators' in the math version `bold' on input line 58.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/m/n on input line 
-57.
+58.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
 (Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/m/n on 
-input line 57.
+input line 58.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
 (Font)                  OT1/cmr/m/it --> TU/TimesNewRoman(0)/m/it on input line
- 57.
+ 58.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
 (Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/b/n on input line 
-57.
+58.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 57.
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 58.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/Consolas(0)/m/n on input line 57.
+(Font)                  OT1/cmtt/m/n --> TU/Consolas(0)/m/n on input line 58.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/b/n on 
-input line 57.
+input line 58.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
 (Font)                  OT1/cmr/bx/it --> TU/TimesNewRoman(0)/b/it on input lin
-e 57.
+e 58.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 57.
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 58.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/Consolas(0)/b/n on input line 57.
+(Font)                  OT1/cmtt/m/n --> TU/Consolas(0)/b/n on input line 58.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -751,7 +759,7 @@ Package color Info: Driver file: xetex.def on input line 149.
 
 (C:\Users\truong pc\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.
 ltx))
-Package hyperref Info: Link coloring ON on input line 57.
+Package hyperref Info: Link coloring ON on input line 58.
  (main (2).out) (main (2).out)
 \@outlinefile=\write3
 \openout3 = `"main (2).out"'.
@@ -759,16 +767,16 @@ Package hyperref Info: Link coloring ON on input line 57.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: listings package is loaded.
 Package caption Info: End \AtBeginDocument code.
-\c@lstlisting=\count321
+\c@lstlisting=\count323
 File: images/hust_logo.png Graphic file (type bmp)
 <images/hust_logo.png>
-LaTeX Font Info:    Trying to load font information for U+msa on input line 80.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 81.
 
 
 (C:\Users\truong pc\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 80.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 81.
 
 
 (C:\Users\truong pc\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
@@ -778,17 +786,43 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 
 ] [1
 
-] (main (2).toc)
+] (main (2).toc [2
+
+])
 \tf@toc=\write4
 \openout4 = `"main (2).toc"'.
 
- [2
 
-] (main (2).lof)
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 15.0434pt, for example:
+(fancyhdr)                \setlength{\headheight}{15.0434pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
+
+[3] (main (2).lof [4
+
+])
 \tf@lof=\write5
 \openout5 = `"main (2).lof"'.
 
- [3
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 15.0434pt, for example:
+(fancyhdr)                \setlength{\headheight}{15.0434pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
+
+[5] (main (2).lot)
+\tf@lot=\write6
+\openout6 = `"main (2).lot"'.
+
+ [6
+
+]
+Chương 1.
+[7
 
 ]
 
@@ -798,21 +832,21 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[4] (main (2).lot)
-\tf@lot=\write6
-\openout6 = `"main (2).lot"'.
-
- [5
-
-]
-Chương 1.
-[6
-
-]
+[8]
 Chương 2.
+
+Underfull \hbox (badness 1629) in paragraph at lines 183--183
+[]|\TU/TimesNewRoman(0)/m/n/12 Đảm bảo throughput 80 Mbps với 1-
+ []
+
+
+Overfull \hbox (0.77713pt too wide) in paragraph at lines 180--191
+ [][] 
+ []
+
 File: images/system_top.png Graphic file (type bmp)
 <images/system_top.png>
-[7
+[9
 
 ]
 File: images/fifo.png Graphic file (type bmp)
@@ -825,9 +859,18 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[8]
+[10]
 File: images/piso.png Graphic file (type bmp)
 <images/piso.png>
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 15.0434pt, for example:
+(fancyhdr)                \setlength{\headheight}{15.0434pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
+
+[11]
 File: images/bmu.png Graphic file (type bmp)
 <images/bmu.png>
 
@@ -838,9 +881,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[9]
-File: images/ascu.png Graphic file (type bmp)
-<images/ascu.png>
+[12]
+File: images/acsu.png Graphic file (type bmp)
+<images/acsu.png>
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -849,7 +892,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[10]
+[13]
 File: images/pmu.png Graphic file (type bmp)
 <images/pmu.png>
 
@@ -860,7 +903,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[11]
+[14]
 File: images/tbu.png Graphic file (type bmp)
 <images/tbu.png>
 
@@ -871,7 +914,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[12]
+[15]
 File: images/sipo.png Graphic file (type bmp)
 <images/sipo.png>
 
@@ -882,37 +925,37 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[13]
-File: images/so_do_khoi.drawio.png Graphic file (type bmp)
-<images/so_do_khoi.drawio.png>
-
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 15.0434pt, for example:
-(fancyhdr)                \setlength{\headheight}{15.0434pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
-
-[14]
-File: images/luu_do_thuat_toan.drawio.png Graphic file (type bmp)
-<images/luu_do_thuat_toan.drawio.png>
-
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 15.0434pt, for example:
-(fancyhdr)                \setlength{\headheight}{15.0434pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
-
-[15]
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 15.0434pt, for example:
-(fancyhdr)                \setlength{\headheight}{15.0434pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
-
 [16]
+File: images/sdk.jpg Graphic file (type bmp)
+<images/sdk.jpg>
+
+Overfull \hbox (45.52718pt too wide) in paragraph at lines 459--460
+ [][] 
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 15.0434pt, for example:
+(fancyhdr)                \setlength{\headheight}{15.0434pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
+
+[17]
+File: images/ldtt.jpg Graphic file (type bmp)
+<images/ldtt.jpg>
+
+Overfull \hbox (45.52718pt too wide) in paragraph at lines 468--469
+ [][] 
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 15.0434pt, for example:
+(fancyhdr)                \setlength{\headheight}{15.0434pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
+
+[18]
 (C:\Users\truong pc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.s
 ty
 File: lstlang1.sty 2023/02/27 1.9 listings language file
@@ -926,30 +969,7 @@ ty
 File: lstlang3.sty 2023/02/27 1.9 listings language file
 )
 Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
-nput line 409.
-
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 15.0434pt, for example:
-(fancyhdr)                \setlength{\headheight}{15.0434pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
-
-[17]
-Chương 3.
-File: images/fifo_log_part1.png Graphic file (type bmp)
-<images/fifo_log_part1.png>
-File: images/fifo_log_part2.png Graphic file (type bmp)
-<images/fifo_log_part2.png>
-File: images/fifo_wave.png Graphic file (type bmp)
-<images/fifo_wave.png>
-[18
-
-]
-File: images/piso_log_part1.png Graphic file (type bmp)
-<images/piso_log_part1.png>
-File: images/piso_log_part2.png Graphic file (type bmp)
-<images/piso_log_part2.png>
+nput line 477.
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -959,6 +979,46 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
 [19]
+Chương 3.
+
+Underfull \hbox (badness 3333) in paragraph at lines 521--521
+[]|\TU/TimesNewRoman(0)/m/n/12 Dữ liệu ổn định sau
+ []
+
+File: images/fifo_log_part1.png Graphic file (type bmp)
+<images/fifo_log_part1.png>
+File: images/fifo_log_part2.png Graphic file (type bmp)
+<images/fifo_log_part2.png>
+[20
+
+]
+File: images/fifo_wave.png Graphic file (type bmp)
+<images/fifo_wave.png>
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 15.0434pt, for example:
+(fancyhdr)                \setlength{\headheight}{15.0434pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
+
+[21]
+Underfull \hbox (badness 5133) in paragraph at lines 559--559
+[]|\TU/TimesNewRoman(0)/m/n/12 Dữ liệu khớp sau 5
+ []
+
+File: images/piso_log_part1.png Graphic file (type bmp)
+<images/piso_log_part1.png>
+File: images/piso_log_part2.png Graphic file (type bmp)
+<images/piso_log_part2.png>
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 15.0434pt, for example:
+(fancyhdr)                \setlength{\headheight}{15.0434pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
+
+[22]
 File: images/piso_wave.png Graphic file (type bmp)
 <images/piso_wave.png>
 
@@ -969,12 +1029,20 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[20]
+[23]
+Underfull \hbox (badness 5217) in paragraph at lines 589--589
+[]|\TU/TimesNewRoman(0)/m/n/12 S0-S0:0, S1-S2:0, S0-S2:2,
+ []
+
+
+Underfull \hbox (badness 5217) in paragraph at lines 591--591
+[]|\TU/TimesNewRoman(0)/m/n/12 S0-S0:2, S1-S2:2, S0-S2:0,
+ []
+
 File: images/bmu_log_part1.png Graphic file (type bmp)
 <images/bmu_log_part1.png>
 File: images/bmu_log_part2.png Graphic file (type bmp)
 <images/bmu_log_part2.png>
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 15.0434pt, for example:
@@ -982,7 +1050,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[21]
+[24]
 File: images/bmu_wave.png Graphic file (type bmp)
 <images/bmu_wave.png>
 
@@ -993,12 +1061,25 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[22]
+[25]
+Underfull \hbox (badness 3364) in paragraph at lines 627--627
+[]|\TU/TimesNewRoman(0)/m/n/12 Chọn nhánh PM+BM
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 635--635
+[]|\TU/TimesNewRoman(0)/m/n/12 PM out =
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 635--635
+\TU/TimesNewRoman(0)/m/n/12 min(PMa+BMa,
+ []
+
 File: images/acsu_log_part1.png Graphic file (type bmp)
 <images/acsu_log_part1.png>
 File: images/acsu_log_part2.png Graphic file (type bmp)
 <images/acsu_log_part2.png>
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 15.0434pt, for example:
@@ -1006,7 +1087,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[23]
+[26]
 File: images/acsu_wave.png Graphic file (type bmp)
 <images/acsu_wave.png>
 
@@ -1017,12 +1098,20 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[24]
+[27]
+Underfull \hbox (badness 10000) in paragraph at lines 667--667
+[]|\TU/TimesNewRoman(0)/m/n/12 valid_i=1, cấp dữ
+ []
+
+
+Underfull \hbox (badness 2261) in paragraph at lines 669--669
+[]|\TU/TimesNewRoman(0)/m/n/12 valid_i=0, thay đổi
+ []
+
 File: images/pmu_log_part1.png Graphic file (type bmp)
 <images/pmu_log_part1.png>
 File: images/pmu_log_part2.png Graphic file (type bmp)
 <images/pmu_log_part2.png>
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 15.0434pt, for example:
@@ -1030,7 +1119,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[25]
+[28]
 File: images/pmu_wave.png Graphic file (type bmp)
 <images/pmu_wave.png>
 
@@ -1041,11 +1130,23 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[26]
+[29]
+Underfull \hbox (badness 10000) in paragraph at lines 703--703
+[]|\TU/TimesNewRoman(0)/m/n/12 valid_o=0, de-
+ []
+
 File: images/tbu_log_part1.png Graphic file (type bmp)
 <images/tbu_log_part1.png>
 File: images/tbu_log_part2.png Graphic file (type bmp)
 <images/tbu_log_part2.png>
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 15.0434pt, for example:
+(fancyhdr)                \setlength{\headheight}{15.0434pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
+
+[30]
 File: images/tbu_wave.png Graphic file (type bmp)
 <images/tbu_wave.png>
 
@@ -1056,12 +1157,30 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[27]
+[31]
+Underfull \hbox (badness 10000) in paragraph at lines 743--743
+[]|\TU/TimesNewRoman(0)/m/n/12 byte_ready=0,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 745--745
+[]|\TU/TimesNewRoman(0)/m/n/12 data_parallel=0xA5,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 747--747
+[]|\TU/TimesNewRoman(0)/m/n/12 data_parallel=0xFF,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 749--749
+[]|\TU/TimesNewRoman(0)/m/n/12 data_parallel=0x00,
+ []
+
 File: images/sipo_log_part1.png Graphic file (type bmp)
 <images/sipo_log_part1.png>
 File: images/sipo_log_part2.png Graphic file (type bmp)
 <images/sipo_log_part2.png>
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 15.0434pt, for example:
@@ -1069,7 +1188,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[28]
+[32]
 File: images/sipo_wave.png Graphic file (type bmp)
 <images/sipo_wave.png>
 
@@ -1080,7 +1199,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[29]
+[33]
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 15.0434pt, for example:
@@ -1088,13 +1207,15 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[30]
-Overfull \hbox (1.61136pt too wide) in paragraph at lines 591--592
+[34]
+Overfull \hbox (1.61136pt too wide) in paragraph at lines 801--802
 []\TU/TimesNewRoman(0)/m/n/12 Module kiểm thử tự động (\TU/Consolas(0)/m/n/12 t
 b_system_top.sv\TU/TimesNewRoman(0)/m/n/12 ) được xây dựng với cơ chế ”Self-che
 cking”.
  []
 
+File: images/test_summary.jpg Graphic file (type bmp)
+<images/test_summary.jpg>
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 15.0434pt, for example:
@@ -1102,9 +1223,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[31]
-File: images/test_summary.jpg Graphic file (type bmp)
-<images/test_summary.jpg>
+[35]
 File: images/log_sys01.jpg Graphic file (type bmp)
 <images/log_sys01.jpg>
 File: images/log_sys03.jpg Graphic file (type bmp)
@@ -1117,7 +1236,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[32]
+[36]
 File: images/log_sys07.jpg Graphic file (type bmp)
 <images/log_sys07.jpg>
 
@@ -1128,11 +1247,42 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[33]
+[37]
 Chương 4.
-[34
+
+Overfull \hbox (35.82442pt too wide) in paragraph at lines 867--868
+[]\TU/TimesNewRoman(0)/b/n/12 Cấp Macros (Hardening): \TU/TimesNewRoman(0)/m/n/
+12 Bao gồm các khối con \TU/Consolas(0)/m/n/12 sync_fifo\TU/TimesNewRoman(0)/m/
+n/12 , \TU/Consolas(0)/m/n/12 piso\TU/TimesNewRoman(0)/m/n/12 , \TU/Consolas(0)
+/m/n/12 sipo\TU/TimesNewRoman(0)/m/n/12 , và \TU/Consolas(0)/m/n/12 viterbi_cor
+e\TU/TimesNewRoman(0)/m/n/12 .
+ []
+
+[38
 
 ]
+Overfull \hbox (13.53773pt too wide) in paragraph at lines 898--899
+[]\TU/TimesNewRoman(0)/b/n/12 Physical Verification: \TU/TimesNewRoman(0)/m/n/1
+2 Chạy DRC (Design Rule Check) và LVS (Layout Vs Schematic)
+ []
+
+
+(C:\Users\truong pc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.s
+ty
+File: lstlang1.sty 2023/02/27 1.9 listings language file
+)
+(C:\Users\truong pc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.st
+y
+File: lstmisc.sty 2023/02/27 1.9 (Carsten Heinz)
+)
+(C:\Users\truong pc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.s
+ty
+File: lstlang1.sty 2023/02/27 1.9 listings language file
+)
+(C:\Users\truong pc\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang2.s
+ty
+File: lstlang2.sty 2023/02/27 1.9 listings language file
+)
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 15.0434pt, for example:
@@ -1140,29 +1290,79 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
 
-[35] [36
+[39]
+Overfull \hbox (3.93663pt too wide) in paragraph at lines 959--961
+[]\TU/TimesNewRoman(0)/m/n/12 Lệnh thực thi flow: \TU/Consolas(0)/m/n/12 ./flow
+.tcl -design sync_fifo -tag RUN_FINAL\TU/TimesNewRoman(0)/m/n/12 . Sau khi hoàn
 
-] [37
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 15.0434pt, for example:
+(fancyhdr)                \setlength{\headheight}{15.0434pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
+
+[40]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 15.0434pt, for example:
+(fancyhdr)                \setlength{\headheight}{15.0434pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
+
+[41]
+File: images/layout_bmu.png Graphic file (type bmp)
+<images/layout_bmu.png>
+File: images/layout_pmu.png Graphic file (type bmp)
+<images/layout_pmu.png>
+File: images/layout_tbu.png Graphic file (type bmp)
+<images/layout_tbu.png>
+File: images/layout_viterbi_core.png Graphic file (type bmp)
+<images/layout_viterbi_core.png>
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 15.0434pt, for example:
+(fancyhdr)                \setlength{\headheight}{15.0434pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
+
+[42]
+File: images/layout_piso.png Graphic file (type bmp)
+<images/layout_piso.png>
+File: images/layout_sync_fifo.png Graphic file (type bmp)
+<images/layout_sync_fifo.png>
+File: images/layout_system_top.png Graphic file (type bmp)
+<images/layout_system_top.png>
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 15.0434pt, for example:
+(fancyhdr)                \setlength{\headheight}{15.0434pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-3.0434pt}.
+
+[43] [44
+
+] [45
 
 ] (main (2).aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-04>
  ***********
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
 Package rerunfilecheck Info: File `"main (2)".out' has not changed.
 (rerunfilecheck)             Checksum: <no file>.
  ) 
 Here is how much of TeX's memory you used:
- 17742 strings out of 409617
- 332524 string characters out of 5773202
- 2059191 words of memory out of 5000000
- 39562 multiletter control sequences out of 15000+600000
- 563370 words of font info for 92 fonts, out of 8000000 for 9000
+ 18312 strings out of 409617
+ 341335 string characters out of 5773202
+ 2100191 words of memory out of 5000000
+ 40114 multiletter control sequences out of 15000+600000
+ 563538 words of font info for 93 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 79i,12n,93p,493b,1813s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 79i,12n,93p,585b,1977s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main (2).pdf (38 pages).
+Output written on main (2).pdf (46 pages).
