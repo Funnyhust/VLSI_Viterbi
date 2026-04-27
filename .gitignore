@@ -1,0 +1,5 @@
+*.out
+*.vcd
+log_system
+path.txt
+node_modules/
